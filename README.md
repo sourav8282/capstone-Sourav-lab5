@@ -44,7 +44,7 @@ Semantic landmarks, skip link, alt text on every image, labels on every form fie
 
 ## Project structure
 ```
-capstone-Mohit-Raj-lab5/
+capstone-sourav-lab5/
 ├── index.html
 ├── style.css
 ├── README.md
